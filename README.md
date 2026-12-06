@@ -62,7 +62,7 @@ what they cost in the original game, but **flying is free**, a flap never uses a
 
 ## Options
 
-At the top of the options block in `goal_src/jak3/engine/target/target-lightjak.gc` (off by default):
+In the `TRUE FLIGHT OPTIONS` block at the top of `goal_src/jak3/engine/target/true-flight.gc` (off by default):
 
 - `*tf-opt-all-light-powers?*` — every Light Jak power from any save
 - `*tf-opt-unlock-extras?*` — every Secrets-menu item and OpenGOAL PC cheat unlocked
@@ -77,11 +77,15 @@ to your save (see above).
 
 ## What this mod changes
 
-- `goal_src/jak3/engine/target/target-lightjak.gc` — the flight, glide, turbo, dash, landing and Dark Jak's flight
+- `goal_src/jak3/engine/target/true-flight.gc` — the mod's own flight code: options, save defaults, the flap, glide,
+  turbo, dash, landing and Dark Jak's flight
+- `goal_src/jak3/engine/target/target-lightjak.gc` — Light Jak's flight states call into `true-flight.gc`
 - `goal_src/jak3/engine/target/flight-core.gc` — the flight both mods share: Dark Jak's flap, glide, turbo, dash and
   posture, and the tuning both games agree on (the same file is in Dark Flight)
-- `goal_src/jak3/engine/target/lightjak-wings.gc` — the wings' dark look: jagged shape, colors and flicker, the two styles,
-  sparks and lightning (Light Jak's own colors are put back the moment the wings stop being Dark Jak's)
+- `goal_src/jak3/engine/target/true-flight-wings.gc` — the wings' dark look: jagged shape, colors and flicker, the two styles,
+  sparks and lightning
+- `goal_src/jak3/engine/target/lightjak-wings.gc` — applies that look to the wings while they are Dark Jak's (Light Jak's
+  own colors are put back the moment they stop being his)
 - `goal_src/jak3/engine/game/task/task-control.gc` — calls the mod's save defaults where the game rebuilds what Jak has
 - `goal_src/jak3/engine/target/target.gc` — Dark Jak takes off from the double jump
 - `goal_src/jak3/engine/target/target-death.gc` — a hit while flying is a flinch in the air

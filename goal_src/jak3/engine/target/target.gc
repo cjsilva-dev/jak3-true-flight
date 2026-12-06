@@ -5,7 +5,7 @@
 ;; name in dgo: target
 ;; dgos: GAME
 
-;; TRUE FLIGHT: Dark Jak flight (defined in target-lightjak.gc)
+;; TRUE FLIGHT: Dark Jak flight (defined in true-flight.gc)
 (define-extern true-flight-dark-takeoff (function none :behavior target))
 (define-extern true-flight-dark-attack-wait (function symbol :behavior target)) ;; a ground attack with the wings out waits for the dark set
 

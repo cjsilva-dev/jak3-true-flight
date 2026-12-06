@@ -84,7 +84,7 @@
   (cty-faction-evaluate-commands arg0)
   )
 
-(define-extern tf-game-defaults (function none)) ;; TRUE FLIGHT (target-lightjak.gc)
+(define-extern tf-game-defaults (function none)) ;; TRUE FLIGHT (true-flight.gc)
 
 (defun update-task-masks ((arg0 symbol))
   (local-vars (a3-2 symbol))

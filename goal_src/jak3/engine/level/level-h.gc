@@ -22,7 +22,7 @@
       )
   (none)
   )
-;; While flying in the city the flight code owns the district wants (target-lightjak.gc). Every
+;; While flying in the city the flight code owns the district wants (flight-stream.gc). Every
 ;; want-levels call (the gate trigger regions) runs this hook afterwards, so the districts are
 ;; re-decided in the same frame instead of thrashing against the regions.
 (define *fs-want-levels-hook* (the-as (function none) #f))
