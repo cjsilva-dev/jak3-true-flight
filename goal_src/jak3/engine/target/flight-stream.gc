@@ -795,7 +795,9 @@
   (fs-abyss-net)
   (fs-wall)
   (set! *fs-fast-load-until* (+ (-> *display* real-clock frame-counter) 60)) ;; drain DGOs while flying
-  (set! *fs-vis-from-air?* #t) ;; new levels draw fully from the air (cam-update.gc)
+  ;; new levels draw fully from the air (cam-update.gc), and for 2 s after the last flying frame;
+  ;; then the game's own rule is back
+  (set! *fs-vis-from-air-until* (+ (-> *display* real-clock frame-counter) (seconds 2)))
   (set! *fs-stream-timer* (+ *fs-stream-timer* 1))
   (when (<= *fs-stream-every* *fs-stream-timer*)
     (set! *fs-stream-timer* 0)
