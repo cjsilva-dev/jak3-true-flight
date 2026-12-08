@@ -73,7 +73,7 @@ What these unlock is saved (in your save file and PC settings) and stays unlocke
 option off again. They are applied with the mod's save defaults (`tf-game-defaults`), in the one place
 the game itself decides what Jak has: whenever it rebuilds Jak's abilities (a new game, a loaded save,
 a respawn, a level change). Nothing is written while you play. With all of them off — the default — the mod writes only Unlimited Light Jak
-to your save (see above).
+and Unlimited Dark Jak to your save (see above).
 
 ## What this mod changes
 
@@ -88,6 +88,10 @@ to your save (see above).
   own colors are put back the moment they stop being his)
 - `goal_src/jak3/engine/game/task/task-control.gc` — calls the mod's save defaults where the game rebuilds what Jak has
 - `goal_src/jak3/engine/target/target.gc` — Dark Jak takes off from the double jump
+- `goal_src/jak3/engine/target/target2.gc`, `target-darkjak.gc` — Dark Jak switched off while his wings are out (a cutscene, for
+  one) drops the form without the get-off animation, which isn't loaded then
+- `goal_src/jak3/engine/target/logic-target.gc` — the fall-out-of-the-world rescue is asked before the game's own endless-fall death
+- `goal_src/jak3/dgos/game.gd` — adds the mod's files to the game's build list
 - `goal_src/jak3/engine/target/target-death.gc` — a hit while flying is a flinch in the air
 - `goal_src/jak3/engine/common-obs/powerups.gc` — the wings are removed before their animations are unloaded
 - `goal_src/jak3/engine/camera/cam-master.gc` — the camera tracks Jak's height while flying
@@ -110,6 +114,7 @@ through the OpenGOAL launcher as usual.
 
 ## Credits
 
+- The code was written by Claude (Anthropic's AI model). cjsilva-dev designed and directed the mod and play-tested it.
 - Built on the [OG-Mod-Base](https://github.com/OpenGOAL-Mods/OG-Mod-Base) template and the
   [OpenGOAL](https://github.com/open-goal/jak-project) project.
 - *Jak 3* © Naughty Dog / Sony Interactive Entertainment. This is a fan project.

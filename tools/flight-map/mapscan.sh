@@ -1,5 +1,5 @@
 #!/bin/bash
-# usage (on the device, game in debug boot with goalc connected and fs-mapscan.gc ml'd):
+# usage (after boot-debug.sh: the game in debug mode, goalc connected in tmux, fs-mapscan.gc loaded):
 #   mapscan.sh <jak2|jak3> <mod dir> <out file> level[=continue-name|=@] [level...]   (=@[master]: load by want with its master level first, Jak stays put; goto=<continue>: just teleport)
 # Teleports to each level, waits for it to be active, scans it; appends the MS/MR/MSEND lines to <out file>.
 game=$1; mod=$2; out=$3; shift 3

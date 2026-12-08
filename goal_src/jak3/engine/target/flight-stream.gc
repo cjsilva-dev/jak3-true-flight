@@ -20,7 +20,7 @@
 ;;     the path ahead, walked cell by cell over the look-ahead distance. Two areas are all the level
 ;;     heap holds, so the order matters: along a seam between two districts with a third ahead, the
 ;;     two under the path stay and the third is only warmed up in the renderer until the path
-;;     reaches it (Corey's fall at the indb/sluma/markb corner was this, 2026-10-02).
+;;     reaches it (a fall at the indb/sluma/markb corner was this, 2026-10-02).
 ;;  2. Wanted set = what is wanted now and isn't a mapped level (the area's wide level, alias and
 ;;     'special levels, an interior Jak is still inside of), then here, then next. With nothing new
 ;;     ahead the last "next" stays (no reload with every wobble near a border); with no next at

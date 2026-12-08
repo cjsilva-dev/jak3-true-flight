@@ -602,7 +602,7 @@
           (('target-darkjak-get-off)
            ;; TRUE FLIGHT: the get-off animations are in the dark set. A cutscene that switches Dark Jak
            ;; off while his wings are out (light set loaded) found them #f and crashed the game
-           ;; (Corey, intro level, 2026-10-12); without them he just drops the form.
+           ;; (intro level, 2026-10-12); without them he just drops the form.
            (cond
              ((= (-> self ext-anim) (target-anim dark))
               (ja-channel-push! 1 (seconds 0.05))

@@ -23,7 +23,7 @@
 ;; - an unstable glow: it drifts, gutters out for a frame now and then and flares on each flap;
 ;; - Dark Jak's own crackle running between the feathers, sparks, and a burst on takeoff;
 ;; - ragged feathers: uneven lengths, kinks toward the tips, thin spiky tips, a nervous twitch.
-;; All of it is tuned live from the REPL through these globals (Corey picked them by eye, 2026-10-08).
+;; All of it is tuned live from the REPL through these globals (picked by eye, 2026-10-08).
 ;; The crackle's bolts: the game's Dark Jak transformation lightning, minus its sound. That spec plays
 ;; "transform-zap" on every bolt, and the crackle fires about 13 bolts a second (2026-10-09: "repeated
 ;; Dark Jak activation" while gliding). The takeoff burst and the flap zap keep the one sound each.
