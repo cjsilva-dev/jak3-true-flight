@@ -1,5 +1,7 @@
-# Known debug forms in the shipped game code, kept on purpose for now (no-debug-leftovers reports
-# them as WARN). One per line: <path>: <code without comments>. Remove a line once its code is gone.
+# Console lines kept on purpose in the shipped game code (no-debug-leftovers reports them as WARN):
+# messages for when something goes wrong (a rescue, a level that will not load, a model that does not
+# match) and lines that only print in a debug boot or behind a switch that is off. They go to the game
+# log, which the bug form asks for. One per line: <path>: <code without comments>.
 goal_src/jak3/engine/level/level-h.gc: (format 0 "LVL ~D ~D ~S ~A ~A ~A~%"
 goal_src/jak3/engine/target/flight-stream.gc: (format 0 "ABYSS: put Jak back at ~,,0M ~,,0M ~,,0M (~D)~%" (-> *fs-safe-pos* x) (-> *fs-safe-pos* y)
 goal_src/jak3/engine/target/flight-stream.gc: (format 0 "FS: ground below Jak, the death line of ~A doesn't apply (~,,0M ~,,0M ~,,0M)~%"

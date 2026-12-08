@@ -466,10 +466,12 @@
                     (want-display-level *load-state* (-> keep i) (-> disp i))
                     )
                 )
-              ;; always logged (one line per change of the level set): with the FSDUMP lines of
+              ;; in a debug boot, one line per change of the level set: with the FSDUMP lines of
               ;; the abyss net, the history a fall through the world is diagnosed from
-              (format 0 "LVL ~D ~D stream ~A ~A ~,,0M ~,,0M~%" frame
-                      (/ (the int (get-cpu-clock)) 300000) here next (-> pos x) (-> pos z))
+              (if *debug-segment*
+                  (format 0 "LVL ~D ~D stream ~A ~A ~,,0M ~,,0M~%" frame
+                          (/ (the int (get-cpu-clock)) 300000) here next (-> pos x) (-> pos z))
+                  )
               )
             )
           )
